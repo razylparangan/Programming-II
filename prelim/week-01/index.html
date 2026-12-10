@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Academic Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Student Academic Dashboard</h1>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#schedule">Class Schedule</a>
+      <a href="#announcements">Announcements</a>
+    </nav>
+  </header>
+
+  <main>
+
+
+    <section id="dashboard" class="box">
+      <h2>Student Information</h2>
+      <p><strong>Student Name:</strong> Razil Parangan</p>
+      <p><strong>Course:</strong> BS in Information Technology (BSIT)</p>
+      <p><strong>Year Level:</strong> First Year</p>
+      <p><strong>Section:</strong> BSIT-IA</p>
+      <p><strong>Academic Year:</strong> 2026–2027</p>
+      <p><strong>Semester:</strong> Second Semester</p>
+    </section>
+
+    
+    <section class="box">
+      <h2>Academic Overview</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Total Enrolled Subjects</h3>
+          <p class="number">5</p>
+        </div>
+        <div class="card">
+          <h3>Total Academic Units</h3>
+          <p class="number">15</p>
+        </div>
+        <div class="card">
+          <h3>Pending Activities</h3>
+          <p class="number">2</p>
+        </div>
+        <div class="card">
+          <h3>Completed Activities</h3>
+          <p class="number">6</p>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="subjects" class="box">
+      <h2>Enrolled Subjects</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Subject Code</th>
+            <th>Subject Description</th>
+            <th>Instructor</th>
+            <th>Number of Units</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>PROG 102</td>
+            <td>Programming II</td>
+            <td>Jetro Almodal</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>n/a</td>
+            <td>Human-Computer Interaction</td>
+            <td>Junmar Abrenica</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>n/a</td>
+            <td>Discrete Mathematics</td>
+            <td>Lourde Amit</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td>n/a</td>
+            <td>PathFit</td>
+            <td>Chemberly Abellera</td>
+            <td>3</td>
+          </tr>
+          <tr>
+            <td>n/a</td>
+            <td>Purposive Communication</td>
+            <td>Ms. Alexandera Reluya</td>
+            <td>3</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    
+    <section id="schedule" class="box">
+      <h2>Weekly Class Schedule</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Day</th>
+            <th>Subject</th>
+            <th>Time</th>
+            <th>Room</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday</td>
+            <td>Programming II</td>
+            <td>8:00 AM – 10:00 AM</td>
+            <td>ComLab 1</td>
+          </tr>
+          <tr>
+            <td>Tuesday</td>
+            <td>Human-Computer Interaction</td>
+            <td>4:00 PM – 5:30 PM</td>
+            <td>Room 204</td>
+          </tr>
+          <tr>
+            <td>Wednesday</td>
+            <td>Discrete Mathematics</td>
+            <td>9:00 AM – 12:00 PM</td>
+            <td>Room 102</td>
+          </tr>
+          <tr>
+            <td>Thursday</td>
+            <td>Networking Fundamentals</td>
+            <td>1:00 PM – 4:00 PM</td>
+            <td>Network Lab</td>
+          </tr>
+          <tr>
+            <td>Friday</td>
+            <td>Purposive Communication</td>
+            <td>10:00 AM – 1:00 PM</td>
+            <td>Room 301</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="announcements" class="box">
+      <h2>Announcements</h2>
+      <div class="notice">
+        <h3>Upcoming Prelim Examination</h3>
+        <p>Prelim exams will be held next week. Review all HTML, CSS, and Git topics.</p>
+      </div>
+      <div class="notice">
+        <h3>Laboratory Activity Submission</h3>
+        <p>Submit Hands-On Activity 01 via your GitHub repository link on Google Classroom.</p>
+      </div>
+      <div class="notice">
+        <h3>Class Schedule Update</h3>
+        <p>Monday laboratory class will meet directly in ComLab 1.</p>
+      </div>
+    </section>
+
+    
+    <section class="box">
+      <h2>Academic Task Reminders</h2>
+      <ul class="tasks">
+        <li>Programming II Activity — <span class="pending">Pending</span></li>
+        <li>Mathematics Assignment — <span class="completed">Completed</span></li>
+        <li>Reading Assignment — <span class="pending">Pending</span></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Programming II | Academic Year 2026–2027</p>
+    <p>Developed by Razil F. Parangan (@razzyladion)</p>
+  </footer>
+
+</body>
+</html>
