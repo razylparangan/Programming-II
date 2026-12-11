@@ -8,7 +8,7 @@ body {
 
 
 header {
-  background-color: #687cec;
+  background-color: #a0abe9;
   color: #ffffff;
   padding: 20px;
   text-align: center;
@@ -50,7 +50,7 @@ main {
 }
 
 h2 {
-  color: #711e8a;
+  color: #d9a6e9;
   margin-top: 0;
   border-bottom: 2px solid #e5e7eb;
   padding-bottom: 8px;
@@ -75,7 +75,7 @@ h2 {
 .card h3 {
   font-size: 15px;
   margin: 0 0 8px 0;
-  color: #921eaf;
+  color: #d18fe2;
 }
 
 .number {
@@ -99,7 +99,7 @@ th, td {
 }
 
 th {
-  background-color: #1e3a8a;
+  background-color: #7996e7;
   color: #ffffff;
 }
 
@@ -109,7 +109,7 @@ tr:nth-child(even) {
 
 .notice {
   background-color: #f8fafc;
-  border-left: 4px solid #6b1e8a;
+  border-left: 4px solid #fbf9fc;
   padding: 10px 15px;
   margin-bottom: 10px;
 }
