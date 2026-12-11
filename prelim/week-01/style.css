@@ -8,7 +8,7 @@ body {
 
 
 header {
-  background-color: #1e3a8a;
+  background-color: #687cec;
   color: #ffffff;
   padding: 20px;
   text-align: center;
@@ -22,10 +22,14 @@ header h1 {
 nav a {
   color: #ffffff;
   text-decoration: none;
-  margin: 0 12px;
+  margin: 0 6px;
   font-weight: bold;
   font-size: 16px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: inline-block;
 }
+
 
 nav a:hover {
   text-decoration: underline;
@@ -41,12 +45,12 @@ main {
   background-color: #ffffff;
   padding: 20px;
   margin-bottom: 20px;
-  border-radius: 8px;
+  border-radius: 2px;
   border: 1px solid #dddddd;
 }
 
 h2 {
-  color: #1e3a8a;
+  color: #711e8a;
   margin-top: 0;
   border-bottom: 2px solid #e5e7eb;
   padding-bottom: 8px;
@@ -63,7 +67,7 @@ h2 {
   min-width: 180px;
   background-color: #eff6ff;
   border: 1px solid #bfdbfe;
-  border-radius: 8px;
+  border-radius: 2px;
   padding: 15px;
   text-align: center;
 }
@@ -71,14 +75,14 @@ h2 {
 .card h3 {
   font-size: 15px;
   margin: 0 0 8px 0;
-  color: #1e40af;
+  color: #921eaf;
 }
 
 .number {
   font-size: 28px;
   font-weight: bold;
   margin: 0;
-  color: #111827;
+  color: #1d2538;
 }
 
 
@@ -103,10 +107,9 @@ tr:nth-child(even) {
   background-color: #f9fafb;
 }
 
-/* Announcements & Tasks */
 .notice {
   background-color: #f8fafc;
-  border-left: 4px solid #1e3a8a;
+  border-left: 4px solid #6b1e8a;
   padding: 10px 15px;
   margin-bottom: 10px;
 }
@@ -127,21 +130,14 @@ tr:nth-child(even) {
 }
 
 .pending {
-  color: #b45309;
+  color: #e9bf9e;
   font-weight: bold;
 }
 
 .completed {
-  color: #15803d;
+  color: #b8f1cd;
   font-weight: bold;
 }
 
 
-footer {
-  background-color: #1e3a8a;
-  color: #ffffff;
-  text-align: center;
-  padding: 15px;
-  margin-top: 30px;
-  font-size: 14px;
-}
+
