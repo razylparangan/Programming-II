@@ -1,6 +1,6 @@
 # Programming II — Weekly Laboratory Activities
 
-* **Student Name:** Razil F. Parangan (`@razzyladion`)
+* **Student Name:** Razil F. Parangan (`@razylparangan`)
 * **Course and Year Level:** BSIT – First Year
 * **Section:** BSIT-IA
 * **Subject:** Programming II
